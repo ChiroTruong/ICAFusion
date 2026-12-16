@@ -1,0 +1,11 @@
+path: /home/sonpt/linhtk/huy/dataset/DroneVehicle_Standard_640x512
+train_rgb: /home/sonpt/linhtk/huy/dataset/DroneVehicle_Standard_640x512/visible/train
+val_rgb: /home/sonpt/linhtk/huy/dataset/DroneVehicle_Standard_640x512/visible/val
+test_rgb: /home/sonpt/linhtk/huy/dataset/DroneVehicle_Standard_640x512/visible/test
+train_ir: /home/sonpt/linhtk/huy/dataset/DroneVehicle_Standard_640x512/infrared/train
+val_ir: /home/sonpt/linhtk/huy/dataset/DroneVehicle_Standard_640x512/infrared/val
+test_ir: /home/sonpt/linhtk/huy/dataset/DroneVehicle_Standard_640x512/infrared/test
+
+# number of classes
+nc: 5
+names: ['bus', 'car', 'freight car', 'truck', 'van']
